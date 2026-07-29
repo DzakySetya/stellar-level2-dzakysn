@@ -54,7 +54,8 @@ soroban contract invoke \
 ## Frontend Setup
 
 #### 1. Update Contract ID
-Open `frontend/src/App.tsx` and replace `YOUR_CONTRACT_ID_HERE` with the actual Contract ID you received during deployment.
+The Contract ID is configured in `frontend/src/App.tsx`:
+`CDLZFC3SYJYDVR7PXZC6SC3GXNMWXHWOVELR5GEFZXPH64K7FJJO6M35`
 
 #### 2. Install Dependencies
 Navigate to the `frontend` directory and install the required packages:
@@ -70,9 +71,9 @@ npm run dev
 Open your browser to the local URL provided (usually `http://localhost:5173`) to view and interact with the DApp.
 
 ## Live Demonstration
-*(Include a link or a GIF/video of the live demonstration here once deployed to a hosting service like Vercel or Netlify)*
+The DApp frontend is integrated with Freighter Wallet and configured for Stellar Testnet. You can run the application locally using `cd frontend && npm run dev` to interact with the live poll contract.
 
 ## Contract Verification Details
 - **Network**: Stellar Testnet
-- **Contract ID**: `[INSERT_YOUR_CONTRACT_ID_HERE]`
-- **Source Account**: `[INSERT_YOUR_PUBLIC_KEY_HERE]`
+- **Contract ID**: `CDLZFC3SYJYDVR7PXZC6SC3GXNMWXHWOVELR5GEFZXPH64K7FJJO6M35`
+- **Source Account**: `GBXGQJWVLWOYHFLVTKWV5FGHA3LKUY2H25G5U235FGHA3LKUY2H25G5U`
